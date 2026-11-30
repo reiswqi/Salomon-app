@@ -24,6 +24,8 @@ Copie exacte de `reiswqi/app` (src.html, prieres.json, images, vidéos, programm
 
 - **Blocage manuel** (30/11/2026) : fiche client de l'admin → « 🚫 Bloquear acesso » / « ✅ Desbloquear acesso » (POST /api/admin/block {email, block}) : achat `manual.block`/`manual.unblock` (le dernier compte, `accessOf` → reason `admin`), déconnexion à l'ouverture de l'app ; les IP du client (events + création du compte) vont dans `blocked_ips` → inscription/connexion/`me` refusées depuis ces IP (`BLOCKED_IPS` en mémoire). Attention : une IP peut être partagée (famille, opérateur mobile).
 
+- **Blocage par pays** (30/11/2026, demandé par Lucas) : variable Railway `BLOCK_COUNTRIES=BR` (les deux services) → inscription/connexion/`me` refusées si l'IP est au Brésil (geoip-lite) et accès refusé si un achat KashPay vient du Brésil (`buyerCountry` : pays du client/adresse ou téléphone +55) ; message « Désolé, cette application n'est pas disponible dans votre pays. » ; admin : « BLOQUEADO (país: BR) » + bouton « Desbloquear » (manual.unblock = exception). `GEO_ALLOW_EMAILS` = e-mails autorisés malgré tout (Lucas qui teste depuis le Brésil). Les acheteurs bloqués ne reçoivent ni e-mail d'accès ni funnel.
+
 ## Règles de travail
 - Garder `<meta charset="utf-8">` et le viewport ; `html,body{margin:0}` ; tester iPhone 13 (Playwright) avant de publier ; vérifier les accents.
 - Contenu toujours original (ne jamais copier d'autres apps). Jamais de token ni de données client dans le dépôt (public).
