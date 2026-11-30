@@ -22,6 +22,8 @@ Copie exacte de `reiswqi/app` (src.html, prieres.json, images, vidéos, programm
 ## À configurer (en attente de Lucas)
 - `ACCESS_MODE=buyers` quand Lucas commence à vendre ; liste des acheteurs → « Liberar acesso » puis e-mails d'accès ; funnel (désactivé par défaut).
 
+- **Blocage manuel** (30/11/2026) : fiche client de l'admin → « 🚫 Bloquear acesso » / « ✅ Desbloquear acesso » (POST /api/admin/block {email, block}) : achat `manual.block`/`manual.unblock` (le dernier compte, `accessOf` → reason `admin`), déconnexion à l'ouverture de l'app ; les IP du client (events + création du compte) vont dans `blocked_ips` → inscription/connexion/`me` refusées depuis ces IP (`BLOCKED_IPS` en mémoire). Attention : une IP peut être partagée (famille, opérateur mobile).
+
 ## Règles de travail
 - Garder `<meta charset="utf-8">` et le viewport ; `html,body{margin:0}` ; tester iPhone 13 (Playwright) avant de publier ; vérifier les accents.
 - Contenu toujours original (ne jamais copier d'autres apps). Jamais de token ni de données client dans le dépôt (public).
