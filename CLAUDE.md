@@ -2,6 +2,8 @@
 
 Lucas (Brésil, parle portugais avec Claude, ton chaleureux, réponses courtes, sans jargon) vend en France l'app **« Prière Sacrée du Roi Salomon »**. C'est le 2e app de Lucas, distinct du 1er (« Temps d'Abondance » / Prière Sacrée, dépôt `reiswqi/app`) : autre dépôt, autre domaine, autre base de données. **Toute l'interface est en français** ; l'admin est en portugais.
 
+> **EN PAUSE (stand-by) depuis le 01/12/2026, à la demande de Lucas** : l'app reste en ligne telle quelle (app-cheminsalomon.com, ACCESS_MODE=buyers) ; ne rien changer ici tant que Lucas ne le relance pas.
+
 ## Ce que Lucas veut (25/11/2026) : **le même app que le 1er, à l'identique**
 Copie exacte de `reiswqi/app` (src.html, prieres.json, images, vidéos, programmes vturb, thème du mois, défi 21 Jours de Renouveau, Père Michel, couleurs bleues, mot « Temps d'Abondance » en haut). **Seule différence : les prières de Saint Antoine sont remplacées par les « Prières du Roi Salomon »** (`SA` : Grande Prière du Roi Salomon + protection, maison/famille, prospérité, guérison ; couvertures `img/sa1–sa5.jpg` = images envoyées par Lucas le 25/11/2026 (titre intégré, 480×720) ; route `#grande-priere`, alias `#saint-antoine`). Une première version « tout Salomon » (autres programmes, autre visuel) a été abandonnée à la demande de Lucas : ne pas la refaire. Quand le 1er app change, reporter la même modification ici (sauf les prières de saint Antoine).
 - `src.html` → `python3 build.py` → `temps-abondance.html` (servi sur `/`). Stockage local `rs1`, `rs_q`, `rs_dev`. `API_URL`/`SUPPORT` = app-cheminsalomon.com.
